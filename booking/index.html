@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking Servis — The Mummy Tactical Motor</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner booking-wide">
+        <a href="/home/" class="brand">
+          <span class="brand-mark">TMT</span>
+          <span>
+            Booking Servis
+            <span class="brand-sub">The Mummy Tactical Motor</span>
+          </span>
+        </a>
+        <nav class="nav-pills">
+          <a href="/home/" class="nav-pill">Home</a>
+          <a href="/booking/" class="nav-pill active">Booking</a>
+          <a href="/bayar/" class="nav-pill">Bayar</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="booking-root" class="booking-container"></main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1/dist/umd/supabase.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/assets/js/qr.js"></script>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/supabase-client.js"></script>
+  <script src="/assets/js/pages/booking.js"></script>
+</body>
+</html>

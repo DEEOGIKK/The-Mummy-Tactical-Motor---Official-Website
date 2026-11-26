@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kasir POS — The Mummy Tactical Motor</title>
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a href="/home/" class="brand">
+          <span class="brand-mark">TMT</span>
+          <span>
+            Kasir &amp; Antrean POS
+            <span class="brand-sub">The Mummy Tactical Motor • Desktop Cockpit</span>
+          </span>
+        </a>
+        <div class="nav-pills">
+          <span id="kasir-clock" class="mono text-xs fw-bold" style="padding:6px 10px;background:var(--surface-muted);border-radius:8px;">--:-- WITA</span>
+          <button id="btn-audio-unlock" class="nav-pill" style="cursor:pointer;background:var(--amber-bg);color:var(--amber);border-color:var(--amber-border);">🔔 Aktifkan Suara</button>
+          <a href="/owner/" class="nav-pill">Owner</a>
+          <a href="/mekanik/" class="nav-pill">Mekanik</a>
+          <button id="btn-switch-kasir" class="nav-pill" style="cursor:pointer;background:var(--surface);border-color:var(--border);">Ganti Profil</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="kasir-root" class="desktop-container stack-md"></main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1/dist/umd/supabase.min.js"></script>
+  <script src="/assets/js/qr.js"></script>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/supabase-client.js"></script>
+  <script src="/assets/js/pages/kasir.js"></script>
+</body>
+</html>

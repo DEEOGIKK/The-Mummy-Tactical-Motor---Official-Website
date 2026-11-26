@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Owner Dashboard — The Mummy Tactical Motor</title>
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner tablet-wide">
+        <a href="/home/" class="brand">
+          <span class="brand-mark">TMT</span>
+          <span>
+            Dashboard Owner
+            <span class="brand-sub">The Mummy Tactical Motor • iPad &amp; Mobile Ready</span>
+          </span>
+        </a>
+        <nav class="nav-pills">
+          <a href="/kasir/" class="nav-pill">Kasir</a>
+          <a href="/mekanik/" class="nav-pill">Mekanik</a>
+          <a href="/owner/" class="nav-pill active">Owner</a>
+          <button id="btn-switch-owner" class="nav-pill" style="cursor:pointer;background:var(--surface);border-color:var(--border);">Keluar</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="owner-root" class="tablet-container stack-md"></main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1/dist/umd/supabase.min.js"></script>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/supabase-client.js"></script>
+  <script src="/assets/js/pages/owner.js"></script>
+</body>
+</html>

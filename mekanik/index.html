@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mekanik — The Mummy Tactical Motor</title>
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner narrow">
+        <a href="/home/" class="brand">
+          <span class="brand-mark">TMT</span>
+          <span>
+            Portal Mekanik
+            <span class="brand-sub">The Mummy Tactical Motor</span>
+          </span>
+        </a>
+        <div class="nav-pills">
+          <span id="mekanik-clock" class="mono text-xs fw-bold" style="padding:4px 8px;background:var(--surface-muted);border-radius:8px;">--:-- WITA</span>
+          <button id="btn-switch-mekanik" class="nav-pill" style="cursor:pointer;background:var(--surface);border-color:var(--border);">Ganti</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="mekanik-root" class="mobile-container stack-md"></main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1/dist/umd/supabase.min.js"></script>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/supabase-client.js"></script>
+  <script src="/assets/js/pages/mekanik.js"></script>
+</body>
+</html>
